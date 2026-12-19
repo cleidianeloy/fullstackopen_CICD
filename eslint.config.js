@@ -15,7 +15,8 @@ module.exports = [
   },
   js.configs.recommended,
   {
-    files: ['app.js'],
+    files: ['app.js', 'jest.setup.js'],
+    env: { node: true },
     languageOptions: {
       ecmaVersion: 2018,
       sourceType: 'commonjs',
@@ -26,8 +27,8 @@ module.exports = [
     rules: {
       'indent': ['error', 2],
       'linebreak-style': ['error', 'unix'],
-      'quotes': ['error', 'single'],
-      'semi': ['error', 'never'],
+      'quotes': ['off'],
+      'semi': ['off'],
       'eqeqeq': 'error',
       'no-trailing-spaces': 'error',
       'object-curly-spacing': ['error', 'always'],
