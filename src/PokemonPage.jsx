@@ -30,7 +30,7 @@ const PokemonPage = ({ previous, next }) => {
   return (
     <>
       <div className="links">
-        {previous && previous?.name &&<Link to={`/pokemon/${previous.name}`}>Previous</Link>}
+        {previous && previous.name &&<Link to={`/pokemon/${previous.name}`}>Previous</Link>}
         <Link to="/">Home</Link>
         {next && next.name && <Link to={`/pokemon/${next.name}`}>Next</Link>}
       </div>
